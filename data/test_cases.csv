@@ -1,0 +1,11 @@
+id,question,expected_category,expected_keywords
+1,Je veux retourner un article commandé hier,Retour,14 jours retour espace client
+2,Ma commande est en retard que dois-je faire,Livraison,retard suivi transporteur support
+3,Mon paiement a été refusé alors que ma carte marche,Paiement,banque plafond 3D Secure
+4,Je veux changer mon adresse de livraison,Commande,modifier adresse préparation support
+5,J'ai reçu un produit cassé,Produit,défectueux photo support commande
+6,Je n'arrive plus à me connecter à mon compte,Compte,connexion mot de passe support
+7,Je veux télécharger ma facture,Paiement,facture espace client commande
+8,Mon colis est marqué livré mais je n'ai rien reçu,Livraison,colis livré non reçu transporteur
+9,Il manque un article dans mon paquet,Commande,article manquant colis photo
+10,Est-ce que je peux retourner un produit soldé,Retour,soldes retour conditions
